@@ -107,19 +107,19 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### Claude Opus 5.5
 
-**Verdict:** care · 2026-11-18 · the user's preferred model for large, highly complex tasks, and fast because it handles most work itself and spawns subagents only when absolutely necessary; fantastic for web design/UI work and considered miles ahead of GPT 6.1 Sol there; also strong for visual documents like PowerPoint decks, but still hallucinates here and there, so don't rely on its research and facts
+**Verdict:** care · 2026-12-04 · my first choice for complex, important work. The downside: it overexplains, and I often have to ask more than once for a simpler answer. On medium effort it makes decisions independently and feels nearly as fast as GPT 6.2 Sol on their tasks. Fantastic for web design and UI work, where the user considers it miles ahead of GPT 6.1 Sol. Also strong for visual documents like PowerPoint decks, but still hallucinates here and there, so don't rely on its research and facts. Avoid for inbox cleanup: it repeatedly left one-time password (OTP) emails and unwanted marketing emails in my inbox despite explicit instructions to delete them
 
 | Aspect | Pros | Cons |
 |---|---|---|
-| Reasoning | | still making some hallucinations and mistakes here and there — would not completely depend on its research and facts |
+| Reasoning | | still making some hallucinations and mistakes here and there — would not completely depend on its research and facts; (2026-11-18) told me there was no option to encrypt my Immich photos. When I asked GPT 6.2 Sol the same question, it found restic for encrypted backups and fscrypt as an option for the live photo directory |
 | Coding | freaking fantastic for web design/UI design: refactored both the user's portfolio website and this LLM report card website, and the UI work on both was amazing; excellent single-prompt autonomous execution: give it long thinking plus one "go ahead, do it" prompt and it delivers; (2026-11-12) the user considers it miles ahead of GPT 6.1 Sol for UI work after Sol made an Opus-designed homepage worse when asked to improve it | |
 | Instruction-following | | |
-| Tool use / agentic | (2026-11-18) does most things itself and only spins up subagents when absolutely necessary, rather than delegating by default | |
+| Tool use / agentic | (2026-11-18) does most things itself and only spins up subagents when absolutely necessary, rather than delegating by default; (2026-11-23) on medium effort, it makes decisions on its own and keeps the task moving | |
 | Context handling | | |
-| Speed / latency | (2026-11-18) considerably faster than GPT 6 Sol, because it does the work itself instead of waiting on slow subagents to gather context | |
+| Speed / latency | (2026-11-18) considerably faster than GPT 6 Sol, because it does the work itself instead of waiting on slow subagents to gather context; (2026-11-23) on medium effort, it feels neck and neck with GPT 6.2 Sol on my tasks. Sol still feels a little faster, but both feel extremely fast | |
 | Cost / efficiency | very low 5-hour usage consumption — reliably light on quota even at large context usage; (2026-11-18) the user feels Anthropic's plans give way more usage than the ChatGPT Plus subscription, which drains very fast by comparison; (2026-10-01) Zcode 30-day usage log: 885 calls, 187M billed tokens plus 181M cache reads — moderate burn for a heavily used model | |
 | Refusals / safety behavior | | |
-| Formatting / output quality | (2026-10-22) behaving really well for visual document creation — the user has been using it for PowerPoint presentations "and whatnot"; visuals don't land exactly right on the first attempt, but after a couple of tweaks it gets to the right place, so for visual stuff definitely a good model | |
+| Formatting / output quality | (2026-10-22) behaving really well for visual document creation — the user has been using it for PowerPoint presentations "and whatnot"; visuals don't land exactly right on the first attempt, but after a couple of tweaks it gets to the right place, so for visual stuff definitely a good model | (2026-12-04) too wordy; I repeatedly had to ask for simpler explanations |
 | Other | (2026-10-01) a really good model that the user likes; feels better and more reliable than Opus 5, reliable for a lot of tasks at the moment; (2026-11-18) definitely the user's preferred model for large tasks and highly complex tasks for now | the user still isn't fully feeling the vibe of it |
 
 ---
@@ -228,6 +228,23 @@ for that task, and never list a model whose task evidence is negative-only.
 | Refusals / safety behavior | | |
 | Formatting / output quality | | |
 | Other | (2026-11-17) the user switched to it from GPT 6.1 Sol and it feels better than 6.1 Sol, though the user does not know why; the OpenAI subscription is being kept because it is the only provider that is actually usable in many of the user's custom self-hosted apps | (2026-11-17) the improvement is a feeling rather than a tested result, so treat it as an early impression; (2026-11-18) the user feels it is not that great even so, and prefers Claude Opus 5.5 for large and highly complex tasks |
+
+### GPT 6.2 Sol
+
+**Verdict:** care · 2026-12-04 · last resort when I hit Anthropic’s usage limit and have no better option. Keep it on medium effort; I don’t trust it for complex or important work. Avoid for inbox cleanup: it repeatedly left one-time password (OTP) emails and unwanted marketing emails in my inbox despite explicit instructions to delete them.
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | (2026-11-18) when I asked how to encrypt my Immich photos, it found restic for encrypted backups and fscrypt as an option for the live photo directory. Claude Opus 5.5 had told me there was no option when I asked the same question. This made me think GPT 6.2 Sol could be a great research assistant | (2026-12-04) after a week on Opus 5.5, switching back was frustrating. Sol felt much weaker on tasks that needed careful reasoning. |
+| Coding | | |
+| Instruction-following | (2026-11-18) seemed to behave better after two `AGENTS.md` revisions | (2026-11-18) the `AGENTS.md` rule to work directly seemed to help at first, but the same frustrating behavior returned even after I made it explicit not to enter plan mode or spawn subagents unless asked |
+| Tool use / agentic | | (2026-11-18) repeatedly entered plan mode and spawned subagents without being asked, even for a couple of lines in a GitHub repo. That made a simple edit frustrating; (2026-11-20) still asks for permission to merge branches or deploy. I'd like `AGENTS.md` to spell out when approval is needed and when it can proceed |
+| Context handling | (2026-11-18) reads Markdown files thoroughly | |
+| Speed / latency | (2026-11-19) on medium thinking, it feels fast and responsive; (2026-11-20) initially felt much faster than Claude Opus 5.5 even on small tasks; (2026-11-23) with both on medium effort, they feel neck and neck on my tasks, with Sol slightly ahead | (2026-11-18) spent too long running checks the task didn't call for; (2026-11-18) even after two `AGENTS.md` revisions, waiting for it to finish tasks was still annoying; (2026-11-19) switching to high thinking made it feel much slower and worse overall than medium, for reasons I don't know |
+| Cost / efficiency | | (2026-11-19) even on medium effort, it still burns through my five-hour usage quota very quickly |
+| Refusals / safety behavior | | |
+| Formatting / output quality | (2026-11-18) the way it talks feels a little better than GPT 6.1 Sol | |
+| Other | | |
 
 ### GPT 6 Luna
 
@@ -671,10 +688,10 @@ Harnesses are the apps/CLIs that models run inside. They're judged on different 
 | Speech to text | Parakeet TDT V2 | care | 2026-08-10 | Testing well with a natural typing style that keeps acronyms lowercase, but it lacks streaming/live transcription. |
 | Speech to text | Nemotron Streaming 3.5 | care | 2026-08-10 | Fast streaming transcription that works fine overall, but once transcribed English speech entirely in Hindi and struggles with single words like Tamil names. |
 | Content writing | Gemini 3.8 Flash | preferred | 2026-09-12 | Go-to model for Tanglish YouTube scripts at medium effort — Tanglish sentences make more sense than Gemini 3.7 Flash, and it is fast and straight to the point. |
+| Complex / important work | Claude Opus 5.5 | preferred | 2026-12-04 | A week of using Opus made it my clear pick for work that needs careful reasoning. I still have to ask it to explain things more simply. |
 | UI / web design | Claude Opus 5.5 | preferred | 2026-11-12 | Refactored the portfolio website and this report card site beautifully in single-prompt runs; the user considers it miles ahead of GPT 6.1 Sol, which made an Opus-designed homepage worse when asked to improve it. |
 | Visual documents / presentations | Claude Opus 5.5 | preferred | 2026-10-22 | PowerPoint presentations come out really well — visuals need a couple of tweaks to land, but they get there; for visual stuff, definitely a good model. |
 | Review / critique | GPT-6 Astra | preferred | 2026-10-01 | Regularly relied on to review every other model's plans and output; immense knowledge that comes close to human intelligence. |
-
 ---
 
 ## Recommendations
@@ -689,6 +706,7 @@ Harnesses are the apps/CLIs that models run inside. They're judged on different 
 | Documentation / writing | Claude Opus 5 | Claude Code (desktop) | high | writer | GPT models are weak for documentation output |
 | Speech to text | Parakeet Unified ENG 0.6B | | | | Recognition accuracy has been degrading; needs a custom-vocabulary workaround |
 | Content writing | Gemini 3.8 Flash | | medium | writer | Only tested on Tanglish YouTube script writing so far |
+| Complex / important work | Claude Opus 5.5 | | | | Expect to ask for simpler explanations. GPT 6.2 Sol is a last resort when the Anthropic quota runs out and there is no better option. |
 | UI / web design | Claude Opus 5.5 | | high | implementer | Still hallucinates here and there — don't rely on its research and facts |
 | Visual documents / presentations | Claude Opus 5.5 | | | | Visuals don't land exactly right on the first attempt — expect a couple of tweak rounds |
 | Review / critique | GPT-6 Astra | | high | reviewer | Very token-hungry and a huge model — reserve for reviews, not everyday work |
