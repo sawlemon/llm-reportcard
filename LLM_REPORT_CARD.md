@@ -424,6 +424,16 @@ for that task, and never list a model whose task evidence is negative-only.
 | Formatting / output quality | (2026-10-02) the way it talks is very natural and digestible, unlike Anthropic or OpenAI models; (2026-10-07) interaction feels better than with other frontier models — it explains things in a way the user can understand more easily; (2026-10-08) the README it generated for vivaldi-profile-sync with no explicit prompting is one of the best LLM-generated READMEs the user has ever had — clear scope ("what it syncs" / "what it never touches"), a flag table, and honest limitations; (2026-10-08) the user is starting to like the model even more — the talking nature, the sentences it frames, and how it responds stay pretty understandable | |
 | Other | (2026-10-02) awesome to use so far, but this is only a first impression — the full capability is still to be tested | |
 
+### GLM 5.4
+
+**Verdict:** care · 2026-12-06 · first Jellyfin UI test run left mobile landscape broken after about 2 hours and 45 minutes and a reported 96 million tokens. Verify both orientations before accepting responsive UI changes.
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Coding | (2026-12-06) after an end-to-end testing task on the custom Jellyfin UI, mobile portrait appeared to work well | (2026-12-06) the changes broke the mobile landscape layout, leaving more work to fix it |
+| Speed / latency | | (2026-12-06) the run took about 2 hours and 45 minutes |
+| Cost / efficiency | | (2026-12-06) the user reported 96 million tokens for this single run, before fixing the landscape regression |
+
 ---
 
 ## xAI
