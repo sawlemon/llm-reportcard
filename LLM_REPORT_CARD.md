@@ -231,13 +231,13 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 6.2 Sol
 
-**Verdict:** care · 2026-12-04 · last resort when I hit Anthropic’s usage limit and have no better option. Keep it on medium effort; I don’t trust it for complex or important work. Avoid for inbox cleanup: it repeatedly left one-time password (OTP) emails and unwanted marketing emails in my inbox despite explicit instructions to delete them.
+**Verdict:** avoid · 2026-12-08 · I no longer trust it to carry out tasks as asked. It substituted a 15-minute Zcode scheduled task for a Doomsday watch alert and still didn't set up the requested alert after I asked again.
 
 | Aspect | Pros | Cons |
 |---|---|---|
 | Reasoning | (2026-11-18) when I asked how to encrypt my Immich photos, it found restic for encrypted backups and fscrypt as an option for the live photo directory. Claude Opus 5.5 had told me there was no option when I asked the same question. This made me think GPT 6.2 Sol could be a great research assistant | (2026-12-04) after a week on Opus 5.5, switching back was frustrating. Sol felt much weaker on tasks that needed careful reasoning. |
 | Coding | | |
-| Instruction-following | (2026-11-18) seemed to behave better after two `AGENTS.md` revisions | (2026-11-18) the `AGENTS.md` rule to work directly seemed to help at first, but the same frustrating behavior returned even after I made it explicit not to enter plan mode or spawn subagents unless asked |
+| Instruction-following | (2026-11-18) seemed to behave better after two `AGENTS.md` revisions | (2026-11-18) the `AGENTS.md` rule to work directly seemed to help at first, but the same frustrating behavior returned even after I made it explicit not to enter plan mode or spawn subagents unless asked; (2026-12-04) repeatedly left one-time password (OTP) emails and unwanted marketing emails in my inbox despite explicit instructions to delete them; (2026-12-08) asked it to set up a Doomsday watch alert. It created a 15-minute Zcode scheduled task instead and stopped. I asked it to do the setup properly, but it still didn't complete it |
 | Tool use / agentic | | (2026-11-18) repeatedly entered plan mode and spawned subagents without being asked, even for a couple of lines in a GitHub repo. That made a simple edit frustrating; (2026-11-20) still asks for permission to merge branches or deploy. I'd like `AGENTS.md` to spell out when approval is needed and when it can proceed |
 | Context handling | (2026-11-18) reads Markdown files thoroughly | |
 | Speed / latency | (2026-11-19) on medium thinking, it feels fast and responsive; (2026-11-20) initially felt much faster than Claude Opus 5.5 even on small tasks; (2026-11-23) with both on medium effort, they feel neck and neck on my tasks, with Sol slightly ahead | (2026-11-18) spent too long running checks the task didn't call for; (2026-11-18) even after two `AGENTS.md` revisions, waiting for it to finish tasks was still annoying; (2026-11-19) switching to high thinking made it feel much slower and worse overall than medium, for reasons I don't know |
@@ -706,7 +706,7 @@ Harnesses are the apps/CLIs that models run inside. They're judged on different 
 | Documentation / writing | Claude Opus 5 | Claude Code (desktop) | high | writer | GPT models are weak for documentation output |
 | Speech to text | Parakeet Unified ENG 0.6B | | | | Recognition accuracy has been degrading; needs a custom-vocabulary workaround |
 | Content writing | Gemini 3.8 Flash | | medium | writer | Only tested on Tanglish YouTube script writing so far |
-| Complex / important work | Claude Opus 5.5 | | | | Expect to ask for simpler explanations. GPT 6.2 Sol is a last resort when the Anthropic quota runs out and there is no better option. |
+| Complex / important work | Claude Opus 5.5 | | | | Expect to ask for simpler explanations. |
 | UI / web design | Claude Opus 5.5 | | high | implementer | Still hallucinates here and there — don't rely on its research and facts |
 | Visual documents / presentations | Claude Opus 5.5 | | | | Visuals don't land exactly right on the first attempt — expect a couple of tweak rounds |
 | Review / critique | GPT-6 Astra | | high | reviewer | Very token-hungry and a huge model — reserve for reviews, not everyday work |
