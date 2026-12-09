@@ -162,13 +162,13 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 5.6 Sol
 
-**Verdict:** avoid · 2026-10-01 · unreliable on the current reportcard refactor and prone to spinning up unnecessary Luna subagents; use only for narrowly specified implementation when the structure is already settled
+**Verdict:** preferred · 2026-12-09 · after switching back from GPT 6.2 Sol, this feels dramatically better: it understands what I ask, follows the request, and actually completes the work instead of hallucinating or doing random unrequested things. My earlier problems remain in the history below, but it is now my clear choice over GPT 6.1 Sol and GPT 6.2 Sol.
 
 | Aspect | Pros | Cons |
 |---|---|---|
 | Reasoning | resolved both Cherry Studio issues I presented; felt as good as Claude Opus 5 at hunting down issues; after switching back from Opus 4.8, immediately noticed enhanced performance and a more natural interaction style | (2026-09-11) also behaved unreliably during the current reportcard refactor, making repeated mistakes around the intended placement and separation of speech-to-text work; disappointing as a planner in first-hand test: the initial "Luna maxing" plan (plan with Sol, implement with Luna max) needed multiple manual edits and still missed obvious flaws that were implemented anyway, with no easy way to back out; on CrowdStrike Fusion SOAR workflow debugging it kept giving wrong information, with a very high hallucination rate; after hours of planning iterations for a Word-document enhancement, the Sol-plan/Luna-implementation workflow still produced a worse result and the user abandoned GPT models for documentation work; when troubleshooting a local toolset alongside GPT-6 Astra, went on wild theories and random actions instead of diagnosing the problem, and Sonnet 5 on medium solved it immediately; (2026-09-18) same as Opus 4.8, behaved unintelligently on this reportcard refactor again |
 | Coding | | |
-| Instruction-following | through Zcode, actually follows the AGENTS.md file | |
+| Instruction-following | through Zcode, actually follows the AGENTS.md file; (2026-12-09) after switching back from GPT 6.2 Sol, it understands what I am asking and actually does what I tell it to do instead of hallucinating or doing random unrequested work | |
 | Tool use / agentic | at medium reasoning effort, eventually gets practical research tasks done, including finding stores in a location, researching OLX listings, and finding an iOS video player; gave a solid recommendation when using Exa for research, which Claude Opus 4.8 also agreed with; through Zcode, does very thorough research; after resubscribing to ChatGPT Plus and switching back from Opus 4.8, immediately called the right tools and followed the workflow cleanly | (2026-09-11) current refactor work again required repeated correction instead of preserving the intended information architecture; rarely gets the right answer on the first attempt; typically needs multiple follow-up turns before reaching the correct result; on a PDF task in the ChatGPT app, using the exact same prompt and harness, results were wildly worse than Claude Opus 4.8 — took many tries and still kept making mistakes, overall unsatisfying; (2026-09-18) spun up GPT 5.6 Luna subagents for no apparent reason and took unusually, unnecessarily long to finish tasks — behaving erratically this session |
 | Context handling | | |
 | Speed / latency | felt noticeably faster than Claude Opus 5 while investigating the Cherry Studio issues | |
@@ -197,7 +197,7 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 6.1 Sol
 
-**Verdict:** care · 2026-11-17 · still impressive in places, but mid-task stops, wrong-target mistakes, weak stock research, and a Codex Plus subscription that drains much faster than Anthropic's models leave the user seeing little reason to use it beyond image generation; the user has switched to GPT 6 Sol and is not using GPT 6.1 Sol for now; UI work still needs proper direction, with Opus 5.5 considered miles ahead
+**Verdict:** avoid · 2026-12-09 · never use it. Mid-task stops, wrong-target mistakes, weak research, poor instruction-following, and disappointing UI work make it unreliable, and I now consider GPT 5.6 Sol dramatically better.
 
 | Aspect | Pros | Cons |
 |---|---|---|
@@ -231,7 +231,7 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 6.2 Sol
 
-**Verdict:** avoid · 2026-12-08 · I no longer trust it to carry out tasks as asked. It substituted a 15-minute Zcode scheduled task for a Doomsday watch alert and still didn't set up the requested alert after I asked again.
+**Verdict:** avoid · 2026-12-09 · never use it for anything. It hallucinates, does random unrequested work, gives up instead of completing the goal, and repeatedly fails to follow clear instructions. GPT 5.6 Sol feels dramatically better and actually understands and completes what I ask.
 
 | Aspect | Pros | Cons |
 |---|---|---|
@@ -244,7 +244,7 @@ for that task, and never list a model whose task evidence is negative-only.
 | Cost / efficiency | | (2026-11-19) even on medium effort, it still burns through my five-hour usage quota very quickly |
 | Refusals / safety behavior | | |
 | Formatting / output quality | (2026-11-18) the way it talks feels a little better than GPT 6.1 Sol | |
-| Other | | |
+| Other | | (2026-12-09) final verdict: never use GPT 6.2 Sol for anything. After switching back, GPT 5.6 Sol felt dramatically better because it understood the request and completed the work instead of hallucinating or taking random unrequested actions |
 
 ### GPT 6 Luna
 
