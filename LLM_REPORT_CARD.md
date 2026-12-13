@@ -214,7 +214,7 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 6 Sol
 
-**Verdict:** care · 2026-11-18 · feels better than GPT 6.1 Sol, though the user cannot say why, but it is slow because it spawns Luna subagents that take a long time to gather context; the user prefers Claude Opus 5.5 for large, complex tasks
+**Verdict:** care · 2026-12-13 · retesting it because GPT 5.6 Sol is leaving the OpenAI subscription (around Dec 23, as far as I know). It gets tasks done but is very slow: over 16 minutes for a simple change Claude Opus 5.5 would finish in a few minutes. Opus 5.5 remains my pick for large, complex tasks
 
 | Aspect | Pros | Cons |
 |---|---|---|
@@ -223,11 +223,11 @@ for that task, and never list a model whose task evidence is negative-only.
 | Instruction-following | | |
 | Tool use / agentic | | (2026-11-18) spawns GPT 6 Luna subagents to gather context, and those subagents are slow; the user contrasts this with Claude Opus 5.5, which does most things itself and only spawns subagents when absolutely necessary |
 | Context handling | | |
-| Speed / latency | | (2026-11-18) takes a lot of time on tasks because of the slow Luna subagents it spawns; Claude Opus 5.5 is considerably faster |
+| Speed / latency | | (2026-11-18) takes a lot of time on tasks because of the slow Luna subagents it spawns; Claude Opus 5.5 is considerably faster; (2026-12-13) took over 16 minutes to make a simple change that Claude Opus 5.5 would have done in a few minutes, and I couldn't tell why it was taking so long |
 | Cost / efficiency | (2026-10-01) Zcode 30-day usage log: 28M billed tokens in the logged period, a small share compared with the heavily used Sol models | (2026-11-18) the ChatGPT Plus subscription drains like crazy and the user feels it is not worth the price, calling it a rip-off; the user feels Anthropic's plans give far more usage |
 | Refusals / safety behavior | | |
 | Formatting / output quality | | |
-| Other | (2026-11-17) the user switched to it from GPT 6.1 Sol and it feels better than 6.1 Sol, though the user does not know why; the OpenAI subscription is being kept because it is the only provider that is actually usable in many of the user's custom self-hosted apps | (2026-11-17) the improvement is a feeling rather than a tested result, so treat it as an early impression; (2026-11-18) the user feels it is not that great even so, and prefers Claude Opus 5.5 for large and highly complex tasks |
+| Other | (2026-11-17) the user switched to it from GPT 6.1 Sol and it feels better than 6.1 Sol, though the user does not know why; the OpenAI subscription is being kept because it is the only provider that is actually usable in many of the user's custom self-hosted apps; (2026-12-13) it did complete the task I gave it during the retest | (2026-11-17) the improvement is a feeling rather than a tested result, so treat it as an early impression; (2026-11-18) the user feels it is not that great even so, and prefers Claude Opus 5.5 for large and highly complex tasks |
 
 ### GPT 6.2 Sol
 
