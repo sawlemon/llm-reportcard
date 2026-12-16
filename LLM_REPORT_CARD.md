@@ -540,6 +540,25 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ---
 
+## Meta
+
+### Muse Ember 1.1
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | | |
+| Coding | | |
+| Instruction-following | | |
+| Tool use / agentic | | |
+| Context handling | | |
+| Speed / latency | | |
+| Cost / efficiency | | |
+| Refusals / safety behavior | | |
+| Formatting / output quality | initial responses feel natural and digestible | |
+| Other | early impression is not bad; needs more testing | |
+
+---
+
 ## Unknown Provider
 
 ### Big Pickle
