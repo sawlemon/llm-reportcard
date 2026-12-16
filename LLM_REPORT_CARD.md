@@ -549,7 +549,7 @@ for that task, and never list a model whose task evidence is negative-only.
 | Reasoning | | |
 | Coding | | |
 | Instruction-following | | |
-| Tool use / agentic | | |
+| Tool use / agentic | eager to get on with tasks rather than just talking about them | |
 | Context handling | | |
 | Speed / latency | | |
 | Cost / efficiency | | |
