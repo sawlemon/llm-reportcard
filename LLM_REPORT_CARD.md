@@ -549,13 +549,13 @@ for that task, and never list a model whose task evidence is negative-only.
 | Reasoning | | |
 | Coding | | |
 | Instruction-following | | |
-| Tool use / agentic | eager to get on with tasks rather than just talking about them | |
+| Tool use / agentic | eager to get on with tasks rather than just talking about them; so far, handles tasks well enough without anything disastrous | |
 | Context handling | | |
 | Speed / latency | | |
 | Cost / efficiency | | |
 | Refusals / safety behavior | | |
 | Formatting / output quality | initial responses feel natural and digestible | |
-| Other | early impression is not bad; needs more testing | |
+| Other | early impression is not bad; needs more testing; so far, kind of nice overall | |
 
 ---
 
