@@ -561,6 +561,21 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ## Unknown Provider
 
+### Flint 1.1
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | | |
+| Coding | | |
+| Instruction-following | | when asked questions, starts doing a task instead of answering or asking clarifying questions |
+| Tool use / agentic | | can spend around 30 minutes pursuing a task of its own choosing rather than conversing about the request |
+| Context handling | | |
+| Speed / latency | | |
+| Cost / efficiency | | |
+| Refusals / safety behavior | | |
+| Formatting / output quality | | reluctant to converse or ask questions |
+| Other | | tested through OpenRouter while provider is still anonymous; current impression is poor, and the user wants to avoid it for critical work |
+
 ### Big Pickle
 
 **Verdict:** care · 2026-08-10 · solid fallback for simple coding and agentic tasks (e.g. SSH config changes) when Anthropic/OpenAI limits are hit, but untested on long-running or complex tasks
