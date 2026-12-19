@@ -371,6 +371,23 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ---
 
+### DeepSeek V4.1 Flash 1214
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | | |
+| Coding | (2026-12-19) used a colleague's repository as a reference and delivered an implementation that looked very good on review, all in one pass without back-and-forth | |
+| Instruction-following | followed the request as given, including merging when explicitly asked without stopping to ask for confirmation again | |
+| Tool use / agentic | | |
+| Context handling | | |
+| Speed / latency | | |
+| Cost / efficiency | | |
+| Refusals / safety behavior | | |
+| Formatting / output quality | | |
+| Other | the result was much more impressive than expected | |
+
+---
+
 ## Zhipu AI
 
 ### GLM 5.2
