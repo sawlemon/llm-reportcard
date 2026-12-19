@@ -231,7 +231,7 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ### GPT 6.2 Sol
 
-**Verdict:** care · 2026-12-04 · last resort when I hit Anthropic’s usage limit and have no better option. Keep it on medium effort; I don’t trust it for complex or important work. Avoid for inbox cleanup: it repeatedly left one-time password (OTP) emails and unwanted marketing emails in my inbox despite explicit instructions to delete them.
+**Verdict:** avoid · 2026-12-19 · I’m dropping it for now after it declined my request to help build OwnTube.
 
 | Aspect | Pros | Cons |
 |---|---|---|
@@ -242,9 +242,9 @@ for that task, and never list a model whose task evidence is negative-only.
 | Context handling | (2026-11-18) reads Markdown files thoroughly | |
 | Speed / latency | (2026-11-19) on medium thinking, it feels fast and responsive; (2026-11-20) initially felt much faster than Claude Opus 5.5 even on small tasks; (2026-11-23) with both on medium effort, they feel neck and neck on my tasks, with Sol slightly ahead | (2026-11-18) spent too long running checks the task didn't call for; (2026-11-18) even after two `AGENTS.md` revisions, waiting for it to finish tasks was still annoying; (2026-11-19) switching to high thinking made it feel much slower and worse overall than medium, for reasons I don't know |
 | Cost / efficiency | | (2026-11-19) even on medium effort, it still burns through my five-hour usage quota very quickly |
-| Refusals / safety behavior | | |
+| Refusals / safety behavior | | (2026-12-19) declined my request to help build OwnTube |
 | Formatting / output quality | (2026-11-18) the way it talks feels a little better than GPT 6.1 Sol | |
-| Other | | |
+| Other | | (2026-12-04) I only used it on medium as a last resort when I hit Anthropic’s usage limit, and didn’t trust it for complex or important work. For inbox cleanup, it repeatedly left one-time password (OTP) emails and unwanted marketing emails despite explicit instructions to delete them. |
 
 ### GPT 6 Luna
 
