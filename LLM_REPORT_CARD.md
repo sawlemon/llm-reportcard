@@ -564,15 +564,15 @@ for that task, and never list a model whose task evidence is negative-only.
 | Aspect | Pros | Cons |
 |---|---|---|
 | Reasoning | | |
-| Coding | | |
+| Coding | (2026-12-21) with a single prompt on OwnTube, spotted things we'd missed, drew on Invidious and another reference project, and nailed the implementation in my view | |
 | Instruction-following | | |
 | Tool use / agentic | eager to get on with tasks rather than just talking about them; so far, handles tasks well enough without anything disastrous | |
 | Context handling | | |
 | Speed / latency | | |
 | Cost / efficiency | | |
 | Refusals / safety behavior | | |
-| Formatting / output quality | initial responses feel natural and digestible | |
-| Other | early impression is not bad; needs more testing; so far, kind of nice overall | |
+| Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand | |
+| Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model | |
 
 ---
 
