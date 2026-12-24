@@ -1,0 +1,45 @@
+name: Prune merged branches
+# Deletes branches fully contained in the default branch (0 commits ahead).
+# Remote side of cleanup; delete_branch_on_merge handles the PR-time case.
+on:
+  schedule:
+    - cron: '0 18 * * 0' # Sundays 23:30 IST (UTC+5:30)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prune-merged-branches
+  cancel-in-progress: false
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Delete branches merged into default branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          default=$(git symbolic-ref refs/remotes/origin/HEAD | sed 's@^refs/remotes/origin/@@')
+          echo "Default branch: $default"
+          git fetch --prune origin
+          # Branches checked out in the runner repo itself are excluded.
+          keep=" $default "
+          deleted=0
+          for b in $(git branch -r --format='%(refname:short)' | sed 's/^origin\///' | grep -vx "$default" | sort -u); do
+            [ "$b" = "HEAD" ] && continue
+            ahead=$(git rev-list --count "origin/$default..origin/$b")
+            if [ "$ahead" = "0" ]; then
+              echo "Deleting merged branch: $b"
+              gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/$b" && deleted=$((deleted+1))
+            else
+              echo "Keeping $b ($ahead commit(s) ahead of $default)"
+            fi
+          done
+          echo "Deleted $deleted branch(es)"
