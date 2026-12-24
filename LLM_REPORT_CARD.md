@@ -380,11 +380,11 @@ for that task, and never list a model whose task evidence is negative-only.
 | Instruction-following | followed the request as given, including merging when explicitly asked without stopping to ask for confirmation again | |
 | Tool use / agentic | | |
 | Context handling | | |
-| Speed / latency | | |
+| Speed / latency | with thinking disabled, very fast | (2026-12-25) with high thinking, very slow and takes a lot of time; that's disappointing given how impressive the implementation work otherwise was |
 | Cost / efficiency | | |
 | Refusals / safety behavior | | |
 | Formatting / output quality | | |
-| Other | the result was much more impressive than expected | |
+| Other | the result was much more impressive than expected | (2026-12-25) the user now prefers Meta Muse Ember 1.1 over it for day-to-day use, despite this model being impressive |
 
 ---
 
@@ -565,14 +565,14 @@ for that task, and never list a model whose task evidence is negative-only.
 |---|---|---|
 | Reasoning | | |
 | Coding | (2026-12-21) with a single prompt on OwnTube, spotted things we'd missed, drew on Invidious and another reference project, and nailed the implementation in my view | |
-| Instruction-following | | |
+| Instruction-following | does what is asked | |
 | Tool use / agentic | eager to get on with tasks rather than just talking about them; so far, handles tasks well enough without anything disastrous | |
 | Context handling | | |
-| Speed / latency | | |
+| Speed / latency | (2026-12-25) very fast | |
 | Cost / efficiency | | |
 | Refusals / safety behavior | | |
-| Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand | |
-| Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model | |
+| Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand; (2026-12-25) conversation feels natural | |
+| Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model; (2026-12-25) preferred over DeepSeek V4.1 Flash 1214 for day-to-day use | |
 
 ---
 
