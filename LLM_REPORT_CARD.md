@@ -578,6 +578,21 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ## Unknown Provider
 
+### Hy 4.1
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | | |
+| Coding | | |
+| Instruction-following | quickly gives what was asked for | |
+| Tool use / agentic | | |
+| Context handling | | |
+| Speed / latency | fast | |
+| Cost / efficiency | | |
+| Refusals / safety behavior | | |
+| Formatting / output quality | | |
+| Other | kind of nice via the OpenCode Go subscription; looks decent for research tasks but not yet tested on them | |
+
 ### Flint 1.1
 
 | Aspect | Pros | Cons |
