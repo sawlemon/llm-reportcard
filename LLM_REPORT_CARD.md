@@ -376,15 +376,15 @@ for that task, and never list a model whose task evidence is negative-only.
 | Aspect | Pros | Cons |
 |---|---|---|
 | Reasoning | | |
-| Coding | (2026-12-19) used a colleague's repository as a reference and delivered an implementation that looked very good on review, all in one pass without back-and-forth | |
-| Instruction-following | followed the request as given, including merging when explicitly asked without stopping to ask for confirmation again | |
-| Tool use / agentic | | |
+| Coding | (2026-12-19) used a colleague's repository as a reference and delivered an implementation that looked very good on review, all in one pass without back-and-forth; (2026-12-25) on a long-horizon penetration test against a freshly set-up split app, ran relentlessly for one to two hours on its own (in a YouTube video, reportedly up to three hours) and got the task done | |
+| Instruction-following | followed the request as given, including merging when explicitly asked without stopping to ask for confirmation again | (2026-12-25) when something goes wrong, the user would rather ask for a correction than have the model stop and ask what to do next |
+| Tool use / agentic | (2026-12-25) great for long agentic work: once given a task, it just goes ahead and does it relentlessly instead of coming back to ask what to do, unlike GPT and Opus models; even when it gets something wrong, it still produces something to correct | |
 | Context handling | | |
-| Speed / latency | with thinking disabled, very fast | (2026-12-25) with high thinking, very slow and takes a lot of time; that's disappointing given how impressive the implementation work otherwise was |
-| Cost / efficiency | | |
+| Speed / latency | with thinking disabled, very fast | (2026-12-25) noticeably slower than Meta Muse Ember 1.1 when actually working; with high thinking, very slow and takes a lot of time, which is disappointing given how impressive the implementation work otherwise was |
+| Cost / efficiency | (2026-12-25) after extensive use across many tasks, barely consumed even 2-3% of the 5-hour rolling window; insanely efficient | |
 | Refusals / safety behavior | | |
 | Formatting / output quality | | |
-| Other | the result was much more impressive than expected | (2026-12-25) the user now prefers Meta Muse Ember 1.1 over it for day-to-day use, despite this model being impressive |
+| Other | the result was much more impressive than expected; (2026-12-25) a great fit for long agentic work | (2026-12-25) the user prefers Meta Muse Ember 1.1 for speed on day-to-day use, despite this model being impressive |
 
 ---
 
@@ -573,13 +573,13 @@ for that task, and never list a model whose task evidence is negative-only.
 
 | Aspect | Pros | Cons |
 |---|---|---|
-| Reasoning | | |
-| Coding | (2026-12-21) with a single prompt on OwnTube, spotted things we'd missed, drew on Invidious and another reference project, and nailed the implementation in my view | |
+| Reasoning | | (2026-12-25) repeatedly got things wrong and assumed a lot while creating a timesheet automation; disappointing there, but still fine because iterating a few times gets it done |
+| Coding | (2026-12-21) with a single prompt on OwnTube, spotted things we'd missed, drew on Invidious and another reference project, and nailed the implementation in my view; (2026-12-25) both this and DeepSeek V4.1 Flash 1214 get the job done | |
 | Instruction-following | does what is asked | |
 | Tool use / agentic | eager to get on with tasks rather than just talking about them; so far, handles tasks well enough without anything disastrous | |
 | Context handling | | |
-| Speed / latency | (2026-12-25) very fast | |
-| Cost / efficiency | | |
+| Speed / latency | (2026-12-25) very fast; feels faster than DeepSeek V4.1 Flash 1214 | |
+| Cost / efficiency | (2026-12-25) after extensive use across many tasks, barely consumed even 2-3% of the 5-hour rolling window; insanely efficient | |
 | Refusals / safety behavior | | |
 | Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand; (2026-12-25) conversation feels natural | |
 | Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model; (2026-12-25) preferred over DeepSeek V4.1 Flash 1214 for day-to-day use | |
