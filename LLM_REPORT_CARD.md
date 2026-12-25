@@ -586,6 +586,25 @@ for that task, and never list a model whose task evidence is negative-only.
 
 ---
 
+## Moonshot AI
+
+### Kimi K3.2 Flash
+
+| Aspect | Pros | Cons |
+|---|---|---|
+| Reasoning | reportedly near the top of open-weight models on benchmarks (user's reading, not independently verified) | |
+| Coding | | |
+| Instruction-following | | |
+| Tool use / agentic | | |
+| Context handling | | |
+| Speed / latency | | |
+| Cost / efficiency | | |
+| Refusals / safety behavior | | |
+| Formatting / output quality | | very talkative; throws out a lot of random stuff that doesn't feel useful at all |
+| Other | | despite the strong benchmark standing, the user doesn't buy this model and is disappointed to see it go; by contrast, when DeepSeek V4.1 Flash 1214 gives a lot of information it feels useful |
+
+---
+
 ## Unknown Provider
 
 ### Hy 4.1
