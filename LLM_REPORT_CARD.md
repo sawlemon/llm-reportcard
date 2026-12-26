@@ -573,16 +573,16 @@ for that task, and never list a model whose task evidence is negative-only.
 
 | Aspect | Pros | Cons |
 |---|---|---|
-| Reasoning | | (2026-12-25) repeatedly got things wrong and assumed a lot while creating a timesheet automation; disappointing there, but still fine because iterating a few times gets it done |
+| Reasoning | | (2026-12-25) repeatedly got things wrong and assumed a lot while creating a timesheet automation; disappointing there, but still fine because iterating a few times gets it done; (2026-12-26) for research it's kinda meh — doesn't present findings clearly, so the user has to ask for specific details again and again (session `ses_d4dc8e9ffffe0EW1qsvIQYOwut`, Seerr/TMDB vs TVDB Cunk show-metadata fix: used the term "phantom" without defining it, prompting repeated "what phantom?" / "so stupid" replies, and gave long explanations the user said they didn't need) |
 | Coding | (2026-12-21) with a single prompt on OwnTube, spotted things we'd missed, drew on Invidious and another reference project, and nailed the implementation in my view; (2026-12-25) both this and DeepSeek V4.1 Flash 1214 get the job done | |
-| Instruction-following | does what is asked | |
+| Instruction-following | does what is asked | (2026-12-26) kept producing extra detail after the user said they didn't need that detail, and switched Seerr TV metadata to TVDB without first making the limited benefit clear (TMDB still drives search and the request backend, so the user asked "why even enable tvdb?") |
 | Tool use / agentic | eager to get on with tasks rather than just talking about them; so far, handles tasks well enough without anything disastrous | |
 | Context handling | | |
-| Speed / latency | (2026-12-25) very fast; feels faster than DeepSeek V4.1 Flash 1214 | |
+| Speed / latency | (2026-12-25) very fast; feels faster than DeepSeek V4.1 Flash 1214; (2026-12-26) fast enough to iterate on repeated clarification requests, but the user would rather it take more time and answer clearly the first time | |
 | Cost / efficiency | (2026-12-25) after extensive use across many tasks, barely consumed even 2-3% of the 5-hour rolling window; insanely efficient | |
 | Refusals / safety behavior | | |
-| Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand; (2026-12-25) conversation feels natural | |
-| Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model; (2026-12-25) preferred over DeepSeek V4.1 Flash 1214 for day-to-day use | |
+| Formatting / output quality | initial responses feel natural and digestible; (2026-12-21) the OwnTube response was crisp and easy to understand; (2026-12-25) conversation feels natural | (2026-12-26) unclear on research tasks; introduces its own jargon and buries the direct answer, so specific details have to be requested repeatedly |
+| Other | early impression is not bad; needs more testing; so far, kind of nice overall; (2026-12-21) really impressed by the OwnTube work and enjoy using this model; (2026-12-25) preferred over DeepSeek V4.1 Flash 1214 for day-to-day use | (2026-12-26) research is a weak spot despite the speed |
 
 ---
 
