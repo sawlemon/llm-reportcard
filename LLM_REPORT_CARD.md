@@ -380,7 +380,7 @@ for that task, and never list a model whose task evidence is negative-only.
 | Instruction-following | followed the request as given, including merging when explicitly asked without stopping to ask for confirmation again | (2026-12-25) when something goes wrong, the user would rather ask for a correction than have the model stop and ask what to do next |
 | Tool use / agentic | (2026-12-25) great for long agentic work: once given a task, it just goes ahead and does it relentlessly instead of coming back to ask what to do, unlike GPT and Opus models; even when it gets something wrong, it still produces something to correct | |
 | Context handling | | |
-| Speed / latency | with thinking disabled, very fast | (2026-12-25) noticeably slower than Meta Muse Ember 1.1 when actually working; with high thinking, very slow and takes a lot of time, which is disappointing given how impressive the implementation work otherwise was |
+| Speed / latency | with thinking disabled, very fast; (2027-01-02) a separate fast variant, which the user uses for FudAI, doesn't have this problem | (2026-12-25) noticeably slower than Meta Muse Ember 1.1 when actually working; with high thinking, very slow and takes a lot of time, which is disappointing given how impressive the implementation work otherwise was; (2027-01-02) the normal variant feels so slow despite being impressive — takes a lot of time |
 | Cost / efficiency | (2026-12-25) after extensive use across many tasks, barely consumed even 2-3% of the 5-hour rolling window; insanely efficient | |
 | Refusals / safety behavior | | |
 | Formatting / output quality | | |
